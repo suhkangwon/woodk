@@ -17,13 +17,13 @@
     font-family:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
     color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; background:#0b1426;
   }
-  body::before{content:"";position:fixed;inset:0;z-index:-1;
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
     background:
       radial-gradient(1200px 700px at 12% -10%, #3a6fd8 0%, transparent 60%),
       radial-gradient(900px 600px at 100% 30%, #c85fa0 0%, transparent 55%),
       radial-gradient(900px 700px at 40% 120%, #1fa39a 0%, transparent 60%),
       #0b1426;}
-  .wrap{max-width:960px;margin:0 auto;padding:56px 24px 40px}
+  .wrap{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:56px 24px 40px}
   header{display:flex;align-items:center;gap:12px;margin-bottom:96px}
   .mark{width:34px;height:34px;border-radius:50%;
     background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(255,255,255,.15) 45%,transparent 70%),#1a3563;
