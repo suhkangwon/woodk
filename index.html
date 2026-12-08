@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WoodK</title>
+<meta name="description" content="WoodK makes small, beautifully crafted desktop apps for Windows.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%23142a4a'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23cfe3ff' stroke-width='5'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#f4f8ff; --muted:rgba(232,240,255,.68); --line:rgba(255,255,255,.16);
+    --navy:#0f2140;
+  }
+  *{box-sizing:border-box;margin:0}
+  html{background:#0b1426}
+  body{
+    font-family:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; background:#0b1426;
+  }
+  body::before{content:"";position:fixed;inset:0;z-index:-1;
+    background:
+      radial-gradient(1200px 700px at 12% -10%, #3a6fd8 0%, transparent 60%),
+      radial-gradient(900px 600px at 100% 30%, #c85fa0 0%, transparent 55%),
+      radial-gradient(900px 700px at 40% 120%, #1fa39a 0%, transparent 60%),
+      #0b1426;}
+  .wrap{max-width:960px;margin:0 auto;padding:56px 24px 40px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:96px}
+  .mark{width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(255,255,255,.15) 45%,transparent 70%),#1a3563;
+    box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45),0 6px 16px rgba(0,0,0,.35)}
+  .brand{font-weight:600;font-size:20px;letter-spacing:.02em}
+  h1{font-size:clamp(36px,6vw,64px);line-height:1.08;font-weight:600;letter-spacing:-.02em;max-width:14ch}
+  .lead{margin-top:20px;font-size:19px;color:var(--muted);max-width:46ch}
+  .glass{
+    position:relative;margin-top:72px;padding:32px;border-radius:24px;
+    background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.05));
+    backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15);
+    box-shadow:inset 1.8px 1.8px 0 rgba(255,255,255,.42),inset -1px -1px 0 rgba(255,255,255,.12),0 7px 22px rgba(0,0,0,.30);
+  }
+  .tag{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;
+    padding:4px 12px;border-radius:999px;background:#fff;color:var(--navy)}
+  .glass h2{margin-top:16px;font-size:30px;font-weight:600}
+  .glass p{margin-top:10px;color:var(--muted);max-width:56ch}
+  .ko{margin-top:6px;font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+  .cell{padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line)}
+  .cell b{display:block;font-weight:600}
+  .cell span{color:var(--muted);font-size:15px}
+  footer{margin-top:88px;padding-top:24px;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:8px 32px;color:var(--muted);font-size:14px}
+  @media (prefers-reduced-transparency:reduce){.glass{backdrop-filter:none;background:rgba(20,34,60,.92)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="mark" aria-hidden="true"></div><div class="brand">WoodK</div></header>
+
+  <main>
+    <h1>Small apps, crafted with care.</h1>
+    <p class="lead">WoodK makes thoughtfully designed desktop software for Windows, with attention to material, light and motion.</p>
+    <p class="lead ko">WoodK는 재질·빛·움직임까지 정성껏 다듬은 Windows 데스크톱 앱을 만듭니다.</p>
+
+    <section class="glass" aria-labelledby="pr">
+      <span class="tag">Coming soon</span>
+      <h2 id="pr">Pretty Right</h2>
+      <p>A beautiful right-click menu for Windows 11. Replace the plain menu on your desktop and in File Explorer with elegant glass designs: round, tiled and more. No code, just pick what you like.</p>
+      <p class="ko">Windows 11의 오른쪽 클릭 메뉴를 원형·타일 같은 유리 디자인으로 바꿔 주는 앱. 코드 없이 보고 고르기만 하면 됩니다.</p>
+      <div class="grid">
+        <div class="cell"><b>Your consent first</b><span>Nothing changes until you agree.</span></div>
+        <div class="cell"><b>Always reversible</b><span>Shift + right-click shows the original menu. Turn it off in one click.</span></div>
+        <div class="cell"><b>Clean uninstall</b><span>Remove it from Settings &gt; Apps. Nothing is left behind.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 WoodK</span>
+    <span>Gimpo, Gyeonggi, Republic of Korea</span>
+  </footer>
+</div>
+</body>
+</html>
